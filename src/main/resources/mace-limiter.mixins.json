@@ -2,7 +2,21 @@
 	"required": true,
 	"package": "io.github.riberii.macelimiter.mixin",
 	"compatibilityLevel": "JAVA_21",
-	"mixins": [],
+	"mixins": [
+		"AnvilMenuMixin",
+		"CrafterBlockMixin",
+		"EnchantCommandMixin",
+		"EnchantmentMenuMixin",
+		"GiveCommandMixin",
+		"GrindstoneMenuMixin",
+		"ItemCommandsMixin",
+		"ItemStackMixin",
+		"LootTableMixin",
+		"MerchantOfferMixin",
+		"RepairItemRecipeMixin",
+		"ServerGamePacketListenerImplMixin",
+		"SmithingMenuMixin"
+	],
 	"injectors": {
 		"defaultRequire": 1
 	}
