@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "mace-limiter-gametest",
+	"version": "1.0.0",
+	"name": "Mace Limiter GameTests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"io.github.riberii.macelimiter.gametest.MaceLimiterGameTests"
+		]
+	},
+	"depends": {
+		"mace-limiter": "*",
+		"fabric-gametest-api-v1": "*"
+	}
+}
