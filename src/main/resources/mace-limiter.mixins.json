@@ -29,6 +29,7 @@
 		"PlayerMixin",
 		"RepairItemRecipeMixin",
 		"ServerGamePacketListenerImplMixin",
+		"ServerPlayerMixin",
 		"ShelfBlockEntityMixin",
 		"SmithingMenuMixin",
 		"TransportItemsBetweenContainersMixin"

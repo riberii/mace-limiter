@@ -1,6 +1,6 @@
 package io.github.riberii.macelimiter.mixin;
 
-import com.llamalad7.mixinextras.injector.modifyexpressionvalue.ModifyExpressionValue;
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import io.github.riberii.macelimiter.MaceSanitizer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.DropperBlock;
