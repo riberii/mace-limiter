@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mace-limiter",
+	"version": "${version}",
+	"name": "Mace Limiter",
+	"description": "Server-side mod restricting maces to unenchanted, Density I, or Wind Burst I.",
+	"authors": [
+		"riberii"
+	],
+	"contact": {
+		"sources": "https://github.com/riberii/mace-limiter"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.riberii.macelimiter.MaceLimiterMod"
+		]
+	},
+	"mixins": [
+		"mace-limiter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

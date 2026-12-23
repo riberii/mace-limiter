@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "io.github.riberii.macelimiter.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
